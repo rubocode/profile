@@ -1,4 +1,5 @@
 > [interests](/profile/interests)
+> &bull; [stevens](/profile/education/stevens/bloom)
 
 ![banner](/profile/photos/banner.png)
 

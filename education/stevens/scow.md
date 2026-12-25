@@ -4,7 +4,7 @@
 
 ## Professor James Scow
 
-Professor Scow was kind, humble and wise &mdash; a mentor of significant influence in my life.
+Professor Scow was kind, humble and wise — a mentor of significant influence in my life.
 
 I had never studied [Philosophy](/profile/interests/philosophy) in my life when
 I took _Philosophy I_ with him during my very first semester at Stevens.
